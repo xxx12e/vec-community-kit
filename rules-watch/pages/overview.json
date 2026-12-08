@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "overview",
-  "last_changed": "2026-11-17",
+  "last_changed": "2026-12-08",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -64,11 +64,11 @@
       "sha256": "aa178ab0781b18a7a328770217796020fcdc683bb7b4f6f1dd9abf546bcbe45b"
     },
     {
-      "chars": 678,
+      "chars": 734,
       "heading": "Launch \u2192 development \u2192 final",
       "level": 2,
       "lines": 25,
-      "sha256": "846674705595469885e4d5096fcf072c2360854f35ba29e966f64d72a8e5198e"
+      "sha256": "0392229c018cf8926cca501204fec0062ac472febc493318b83a188d7e66886e"
     },
     {
       "chars": 1041,
@@ -78,6 +78,6 @@
       "sha256": "70bdb7c043466f1ad960d623378541965ac913edf77b4445ef64fbc345008710"
     }
   ],
-  "sha256": "4587bbb55e739acf1cb526de9be4a2dd066a9e7f358a750144aa31fe27c3169d",
+  "sha256": "0722ed9510f28732d0e2b8a7103aff660a0e73fe27849df61d109082454f3970",
   "url": "https://virtualembryo.ai/challenge"
 }

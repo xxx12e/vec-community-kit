@@ -4,6 +4,51 @@ Newest first. One entry per run that found a change or a fetch problem. Written 
 
 <!-- entries below, newest first -->
 
+## 2026-12-08 (run 18:40 UTC)
+
+### Pages
+
+#### Overview
+
+Overview (https://virtualembryo.ai/challenge): 1 section(s) changed, +2 / -2 lines.
+
+- Changed: "Launch → development → final" (+2 / -2 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Launch → development → final
+- 1 Dec
++ 7 Dec
+- Winners notified
++ Public notice · Provisional results published; appeals until 10 December
+```
+
+#### Timeline
+
+Timeline (https://virtualembryo.ai/challenge/timeline): 1 section(s) changed, +7 / -6 lines.
+Dates may have moved: check your plan against the new schedule.
+
+- Changed: "Challenge timeline" (+7 / -6 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Challenge timeline
+- 1 Dec
++ 7 Dec
+- Winners notified
++ Public notice · Provisional results published; appeals until 10 December
+- 2026-12-01
++ 2026-12-07
+- Winners notified
++ Public notice
+- Winning teams are contacted privately, so they have time to arrange travel or a remote talk.
++ Provisional results published; appeals until 10 December
++ The provisional prize list is on the Leaderboard page, after a review of the leading entries in both tracks against the Rules. It is open for appeals until 12:00 PST (20:00 UTC) on 10 December. ...
+```
+(1 more changed lines not quoted)
+
 ## 2026-11-26 (run 16:59 UTC)
 
 ### Phase endpoint (https://kg.virtualembryo.ai/challenge/phase)

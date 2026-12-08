@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "timeline",
-  "last_changed": "2026-11-17",
+  "last_changed": "2026-12-08",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -23,13 +23,13 @@
   ],
   "sections": [
     {
-      "chars": 3200,
+      "chars": 3590,
       "heading": "Challenge timeline",
       "level": 1,
-      "lines": 45,
-      "sha256": "79bbacc5fae0f019c6a215f8f9d2b3ad78aac42b4ec346ed408f0e33035ac6ba"
+      "lines": 46,
+      "sha256": "a175485d9a60bec80adc200b273486f3859e4d6082ed8f733e594fa0738dacff"
     }
   ],
-  "sha256": "033988ab460b98d15e65c9370ff45fe8eaefc5314ee23e58dccbf3ab33814476",
+  "sha256": "a2901bbf12e625970f8b64de511104b47bd36ee075fc6e0b74bb0981cf1dbb1d",
   "url": "https://virtualembryo.ai/challenge/timeline"
 }

@@ -4,6 +4,51 @@
 
 <!-- entries below, newest first -->
 
+## 2026-12-08（UTC 18:40 运行）
+
+### 页面
+
+#### 概览页
+
+概览页（https://virtualembryo.ai/challenge）：1 个小节有改动，+2 / -2 行。
+
+- 改动：“Launch → development → final”（+2 / -2 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Launch → development → final
+- 1 Dec
++ 7 Dec
+- Winners notified
++ Public notice · Provisional results published; appeals until 10 December
+```
+
+#### 时间线
+
+时间线（https://virtualembryo.ai/challenge/timeline）：1 个小节有改动，+7 / -6 行。
+日期可能变了：请按新的日程核对你的计划。
+
+- 改动：“Challenge timeline”（+7 / -6 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Challenge timeline
+- 1 Dec
++ 7 Dec
+- Winners notified
++ Public notice · Provisional results published; appeals until 10 December
+- 2026-12-01
++ 2026-12-07
+- Winners notified
++ Public notice
+- Winning teams are contacted privately, so they have time to arrange travel or a remote talk.
++ Provisional results published; appeals until 10 December
++ The provisional prize list is on the Leaderboard page, after a review of the leading entries in both tracks against the Rules. It is open for appeals until 12:00 PST (20:00 UTC) on 10 December. ...
+```
+（另有 1 行改动没有引用）
+
 ## 2026-11-26（UTC 16:59 运行）
 
 ### 阶段接口（https://kg.virtualembryo.ai/challenge/phase）
