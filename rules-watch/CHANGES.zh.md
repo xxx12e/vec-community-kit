@@ -4,6 +4,25 @@
 
 <!-- entries below, newest first -->
 
+## 2026-12-13（UTC 21:50 运行）
+
+### 页面
+
+#### 时间线
+
+时间线（https://virtualembryo.ai/challenge/timeline）：1 个小节有改动，+1 / -1 行。
+日期可能变了：请按新的日程核对你的计划。
+
+- 改动：“Challenge timeline”（+1 / -1 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Challenge timeline
+- ...IPS 2026 competition workshop: Saturday 12 December, 1:00–3:15 PM EST, Room C210, Georgia World Congress Center, Atlanta. Final rankings use the hidden test set, not the development leaderboard.
++ ...December, 1:00–3:15 PM EST, Room C210, Georgia World Congress Center, Atlanta. Final rankings use the hidden test set, not the development leaderboard. The final list is on the Leaderboard page.
+```
+
 ## 2026-12-08（UTC 18:40 运行）
 
 ### 页面

@@ -4,6 +4,25 @@ Newest first. One entry per run that found a change or a fetch problem. Written 
 
 <!-- entries below, newest first -->
 
+## 2026-12-13 (run 21:50 UTC)
+
+### Pages
+
+#### Timeline
+
+Timeline (https://virtualembryo.ai/challenge/timeline): 1 section(s) changed, +1 / -1 lines.
+Dates may have moved: check your plan against the new schedule.
+
+- Changed: "Challenge timeline" (+1 / -1 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Challenge timeline
+- ...IPS 2026 competition workshop: Saturday 12 December, 1:00–3:15 PM EST, Room C210, Georgia World Congress Center, Atlanta. Final rankings use the hidden test set, not the development leaderboard.
++ ...December, 1:00–3:15 PM EST, Room C210, Georgia World Congress Center, Atlanta. Final rankings use the hidden test set, not the development leaderboard. The final list is on the Leaderboard page.
+```
+
 ## 2026-12-08 (run 18:40 UTC)
 
 ### Pages
