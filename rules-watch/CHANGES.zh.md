@@ -4,6 +4,12 @@
 
 <!-- entries below, newest first -->
 
+## 2026-12-16（UTC 02:25 运行）
+
+### 网站链接
+
+- 比赛网站上出现新链接：https://virtualembryo.ai/challenge/certificate（尚未列入监测：可能是值得一读的新页面）
+
 ## 2026-12-13（UTC 21:50 运行）
 
 ### 页面

@@ -4,6 +4,12 @@ Newest first. One entry per run that found a change or a fetch problem. Written 
 
 <!-- entries below, newest first -->
 
+## 2026-12-16 (run 02:25 UTC)
+
+### Site links
+
+- New link on the challenge site: https://virtualembryo.ai/challenge/certificate (not in the watch list yet: it may be a new page worth reading)
+
 ## 2026-12-13 (run 21:50 UTC)
 
 ### Pages

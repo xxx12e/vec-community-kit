@@ -7,6 +7,7 @@
     "/challenge/account",
     "/challenge/account/submissions",
     "/challenge/baselines",
+    "/challenge/certificate",
     "/challenge/community",
     "/challenge/data",
     "/challenge/evaluation",
