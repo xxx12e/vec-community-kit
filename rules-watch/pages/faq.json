@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "faq",
-  "last_changed": "2026-10-28",
+  "last_changed": "2026-12-17",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -52,11 +52,11 @@
       "sha256": "e12de8302db72ffe659ea371138135aeeaf0e55ba056607fa49df3a57cbb72c4"
     },
     {
-      "chars": 4408,
+      "chars": 4856,
       "heading": "Data",
       "level": 2,
       "lines": 10,
-      "sha256": "3000d8fd26698c45bd6c74fcc73c525e4f60061242be9bf2fe9341330d883a73"
+      "sha256": "2f307376eae7fcfd7ed71655609d668effb7cd1b5e5c31aa46c3b50d128b5d6d"
     },
     {
       "chars": 1132,
@@ -73,6 +73,6 @@
       "sha256": "b18c70a67b46e0a17005c40f38fab35f5f743b70d0b07b793fcc191499fbb1b4"
     }
   ],
-  "sha256": "dde0a3dd5fe1d6504357883e3d814c2edf463bb64b16286278cf325237978138",
+  "sha256": "ee988c8e32930d532714b023e77d6facecbe8138e2130f904e1a37a2d329306e",
   "url": "https://virtualembryo.ai/challenge/faq"
 }

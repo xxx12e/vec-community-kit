@@ -4,6 +4,80 @@
 
 <!-- entries below, newest first -->
 
+## 2026-12-17（UTC 13:19 运行）
+
+### 页面
+
+#### 使用条款
+
+使用条款（https://virtualembryo.ai/challenge/terms）：1 个小节有改动，+1 / -0 行。
+使用条款变了：请到原页面阅读改动的小节。
+
+- 改动：“14. Research Use and Scientific Integrity”（+1 / -0 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ 14. Research Use and Scientific Integrity
++ Update, 16 December 2026: the dataset is now described in the data-generating team’s preprint, Zhang Q, et al. 4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the Ea...
+```
+
+#### 常见问题（FAQ）
+
+常见问题（FAQ）（https://virtualembryo.ai/challenge/faq）：1 个小节有改动，+1 / -1 行。
+FAQ 里常有对边界情况的裁定：请阅读改动的回答。
+
+- 改动：“Data”（+1 / -1 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Data
+- ...lic presentation must receive prior approval from Dr. Neil Chi and the data-generating team. Any publication using the dataset must also appropriately credit Dr. Qingquan Zhang and Dr. Neil Chi.
++ ... Update, 16 December 2026: the dataset is now described in the data-generating team’s preprint, Zhang Q, et al. 4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the E...
+```
+
+#### 合作发表
+
+合作发表（https://virtualembryo.ai/challenge/publish）：1 个小节有改动，+9 / -1 行。
+
+- 改动：“Data permission is required”（+9 / -1 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Data permission is required
+- The Challenge dataset has not yet been published. Any use of it in a publication or public presentation requires prior written approval from Dr. Neil Chi and the data-generating team. Any result...
++ ...enge dataset is described in the data-generating team's bioRxiv preprint, which any use of the data must cite (see below). Any use of it in a publication or public presentation also requires pri...
++ How to cite
++ If you use the Challenge data or build on the Challenge, please cite the Challenge papers and the data-generating team's preprint:
++ The Challenge
++ Ding J, Lu Y, Zhang Q, Zeng Z, Xu W, Fishman N, He Y, He S, Song L, Xing E, Zou J, Fox E, Zitnik M, Chi N, Qiu X. The Virtual Embryo Challenge: Generative Modeling of Embryogenesis Across Space,...
++ The vision
+```
+（另有 3 行改动没有引用）
+
+#### 数据页
+
+数据页（https://virtualembryo.ai/challenge/data）：1 个小节有改动，+9 / -1 行。
+数据页列出阶段、下载和各榜细胞数：请与榜契约对照。
+
+- 改动：“Where the data comes from”（+9 / -1 行）
+
+改动的行（英文原文的简短摘录）：
+
+```diff
+@@ Where the data comes from
+- Competition datasets are provided for research and educational purposes. Any use, reuse, publication, presentation, or redistribution of the data outside the Challenge must appropriately acknowl...
++ How to cite
++ If you use the Challenge data or build on the Challenge, please cite the Challenge papers and the data-generating team's preprint:
++ The Challenge
++ Ding J, Lu Y, Zhang Q, Zeng Z, Xu W, Fishman N, He Y, He S, Song L, Xing E, Zou J, Fox E, Zitnik M, Chi N, Qiu X. The Virtual Embryo Challenge: Generative Modeling of Embryogenesis Across Space,...
++ The vision
++ Cao N, Lu Y, Qiu X. Towards predictive virtual embryos with genomics and AI. Nature Methods 23, 1666–1670 (2026). doi:10.1038/s41592-026-03055-4
+```
+（另有 3 行改动没有引用）
+
 ## 2026-12-16（UTC 02:25 运行）
 
 ### 网站链接

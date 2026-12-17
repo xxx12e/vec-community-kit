@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "data",
-  "last_changed": "2026-11-25",
+  "last_changed": "2026-12-17",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -25,6 +25,7 @@
     "/challenge/panels/T3__gata4.genes.txt",
     "/challenge/panels/index.json",
     "/challenge/panels/t1_composition.json",
+    "/challenge/paper/neurips-competition",
     "/challenge/privacy",
     "/challenge/prizes",
     "/challenge/publish",
@@ -134,11 +135,11 @@
       "sha256": "efcfc2a8af39d98886ad994e151bacb9f6e9603cc97d9a907593dc7e0ccd18ab"
     },
     {
-      "chars": 918,
+      "chars": 2200,
       "heading": "Where the data comes from",
       "level": 2,
-      "lines": 2,
-      "sha256": "5eeea211a809e4d2d0f3938a2079330798c368b31090b6a883f1fe59ec0e14d9"
+      "lines": 10,
+      "sha256": "26139ea2f6f050570687b663478748697b9c038e16df32a01ae58c78ca4f544f"
     },
     {
       "chars": 3861,
@@ -155,6 +156,6 @@
       "sha256": "0930ef1931f9369ffb79dc6e75ddc001a45d9ffda2ef0d7e2e8812ce1a3c81be"
     }
   ],
-  "sha256": "caa69c5dfe5dff4b901b63e6e909b9b8089ce5ae6ae71a871ef518452c72e24d",
+  "sha256": "e302bcc5fc684d0f57c58fa4aa4e6cc0155e6fab7ecde65a4e6cbbcadf657a65",
   "url": "https://virtualembryo.ai/challenge/data"
 }

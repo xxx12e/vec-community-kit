@@ -4,6 +4,80 @@ Newest first. One entry per run that found a change or a fetch problem. Written 
 
 <!-- entries below, newest first -->
 
+## 2026-12-17 (run 13:19 UTC)
+
+### Pages
+
+#### Terms of Use
+
+Terms of Use (https://virtualembryo.ai/challenge/terms): 1 section(s) changed, +1 / -0 lines.
+The terms of use changed: read the changed sections on the page.
+
+- Changed: "14. Research Use and Scientific Integrity" (+1 / -0 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ 14. Research Use and Scientific Integrity
++ Update, 16 December 2026: the dataset is now described in the data-generating team’s preprint, Zhang Q, et al. 4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the Ea...
+```
+
+#### FAQ
+
+FAQ (https://virtualembryo.ai/challenge/faq): 1 section(s) changed, +1 / -1 lines.
+The FAQ often carries rulings on edge cases: read the changed answers.
+
+- Changed: "Data" (+1 / -1 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Data
+- ...lic presentation must receive prior approval from Dr. Neil Chi and the data-generating team. Any publication using the dataset must also appropriately credit Dr. Qingquan Zhang and Dr. Neil Chi.
++ ... Update, 16 December 2026: the dataset is now described in the data-generating team’s preprint, Zhang Q, et al. 4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the E...
+```
+
+#### Publish with us
+
+Publish with us (https://virtualembryo.ai/challenge/publish): 1 section(s) changed, +9 / -1 lines.
+
+- Changed: "Data permission is required" (+9 / -1 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Data permission is required
+- The Challenge dataset has not yet been published. Any use of it in a publication or public presentation requires prior written approval from Dr. Neil Chi and the data-generating team. Any result...
++ ...enge dataset is described in the data-generating team's bioRxiv preprint, which any use of the data must cite (see below). Any use of it in a publication or public presentation also requires pri...
++ How to cite
++ If you use the Challenge data or build on the Challenge, please cite the Challenge papers and the data-generating team's preprint:
++ The Challenge
++ Ding J, Lu Y, Zhang Q, Zeng Z, Xu W, Fishman N, He Y, He S, Song L, Xing E, Zou J, Fox E, Zitnik M, Chi N, Qiu X. The Virtual Embryo Challenge: Generative Modeling of Embryogenesis Across Space,...
++ The vision
+```
+(3 more changed lines not quoted)
+
+#### Data
+
+Data (https://virtualembryo.ai/challenge/data): 1 section(s) changed, +9 / -1 lines.
+The Data page lists stages, downloads and per-board cell counts: compare it with the board contract.
+
+- Changed: "Where the data comes from" (+9 / -1 lines)
+
+Changed lines (short excerpts):
+
+```diff
+@@ Where the data comes from
+- Competition datasets are provided for research and educational purposes. Any use, reuse, publication, presentation, or redistribution of the data outside the Challenge must appropriately acknowl...
++ How to cite
++ If you use the Challenge data or build on the Challenge, please cite the Challenge papers and the data-generating team's preprint:
++ The Challenge
++ Ding J, Lu Y, Zhang Q, Zeng Z, Xu W, Fishman N, He Y, He S, Song L, Xing E, Zou J, Fox E, Zitnik M, Chi N, Qiu X. The Virtual Embryo Challenge: Generative Modeling of Embryogenesis Across Space,...
++ The vision
++ Cao N, Lu Y, Qiu X. Towards predictive virtual embryos with genomics and AI. Nature Methods 23, 1666–1670 (2026). doi:10.1038/s41592-026-03055-4
+```
+(3 more changed lines not quoted)
+
 ## 2026-12-16 (run 02:25 UTC)
 
 ### Site links

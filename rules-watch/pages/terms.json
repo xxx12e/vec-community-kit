@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "terms",
-  "last_changed": "2026-10-21",
+  "last_changed": "2026-12-17",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -129,13 +129,13 @@
       "sha256": "4640be04d01e6906c08fb0f98c98d940cdf01c043121fb35d7570746761c8f7b"
     },
     {
-      "chars": 1466,
+      "chars": 1913,
       "heading": "14. Research Use and Scientific Integrity",
       "level": 2,
-      "lines": 6,
-      "sha256": "b299dd32f739409f0b7648acee1ffc048a8432527c42ed2b6b260299e571b40b"
+      "lines": 7,
+      "sha256": "9938c247db537a4d3a68b36aa8e02b2afbb6d8164e3f32eadffd2a7a16505f38"
     }
   ],
-  "sha256": "06efad30b5a622ab3c2701bb73adeb1daa22430c67da4b74c6aad6b3a7046943",
+  "sha256": "856987c800c4eb2106ab596544e1f675a594278bfb3c469a4df21dccc42d089c",
   "url": "https://virtualembryo.ai/challenge/terms"
 }

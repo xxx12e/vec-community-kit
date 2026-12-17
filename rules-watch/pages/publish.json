@@ -1,7 +1,7 @@
 {
   "full_text_in_repo": false,
   "id": "publish",
-  "last_changed": "2026-09-30",
+  "last_changed": "2026-12-17",
   "links": [
     "/challenge",
     "/challenge/account",
@@ -14,6 +14,7 @@
     "/challenge/evaluation",
     "/challenge/faq",
     "/challenge/leaderboard",
+    "/challenge/paper/neurips-competition",
     "/challenge/privacy",
     "/challenge/prizes",
     "/challenge/publish",
@@ -46,11 +47,11 @@
       "sha256": "ac36d61ab696b5e9efa6192d0ae6bb54f5f3acaf0569d5457a0839caa9bfc6c1"
     },
     {
-      "chars": 569,
+      "chars": 1490,
       "heading": "Data permission is required",
       "level": 2,
-      "lines": 3,
-      "sha256": "e46afb3bd57f73bb75d8246dd4238b845cea065864c46a07a4bf2eba9a67d0b1"
+      "lines": 11,
+      "sha256": "4a4eceb20fb7860ad54b42825e01f4ed94a4e92343c1d3b0fbe1b6f2ee82d198"
     },
     {
       "chars": 1332,
@@ -60,6 +61,6 @@
       "sha256": "bf330a19ffb32823c5e1d100ca3e4fa4a96a33024ac19f1ef65f07fc74e7c888"
     }
   ],
-  "sha256": "eb7ae0505714cb0b6422886c013f3b6db3165b5f7a4bb601e5e98cf6fe4c0028",
+  "sha256": "4eb3dcad3423b267c1e3477a3027d3f60b25806aff16263062b8464b0d1d9054",
   "url": "https://virtualembryo.ai/challenge/publish"
 }
